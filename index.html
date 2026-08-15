@@ -70,6 +70,21 @@
 </script>
 </head>
 <body>
+<!-- Icon sprite: every icon on the page is referenced from here via <use> -->
+<svg class="icon-sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-telegram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m6.34 6.34-2.83-2.83"/><path d="M2 12h4"/><path d="m6.34 17.66-2.83 2.83"/><path d="M12 18v4"/><path d="m17.66 17.66 2.83 2.83"/><path d="M18 12h4"/><path d="m17.66 6.34 2.83-2.83"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></symbol>
+</svg>
+
 <a href="#top" class="skip-link">Перейти к содержанию</a>
 
 <header class="site-header" id="siteHeader">
@@ -92,7 +107,7 @@
     </div>
 
     <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg class="icon" width="24" height="24" aria-hidden="true"><use href="#i-menu"/></svg>
     </button>
   </div>
 
@@ -217,7 +232,7 @@
         >
           <img src="images/back.jpg" alt="Суставные и мягкотканные техники" loading="lazy" />
           <span class="gallery-plus">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-plus"/></svg>
           </span>
           <span class="gallery-overlay">
             <h3>Суставные и мягкотканные техники</h3>
@@ -236,7 +251,7 @@
         >
           <img src="images/abdomen.jpg" alt="Висцеральные практики (правка живота)" loading="lazy" />
           <span class="gallery-plus">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-plus"/></svg>
           </span>
           <span class="gallery-overlay">
             <h3>Висцеральные практики</h3>
@@ -255,7 +270,7 @@
         >
           <img src="images/neck.jpg" alt="Краниосакральная техника" loading="lazy" />
           <span class="gallery-plus">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-plus"/></svg>
           </span>
           <span class="gallery-overlay">
             <h3>Краниосакральная техника</h3>
@@ -274,7 +289,7 @@
         >
           <img src="images/legs.jpg" alt="Мышечно-энергетические техники" loading="lazy" />
           <span class="gallery-plus">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-plus"/></svg>
           </span>
           <span class="gallery-overlay">
             <h3>Мышечно-энергетические техники</h3>
@@ -299,39 +314,39 @@
 
       <div class="indications-grid reveal">
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Остеохондроз
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Грыжи и протрузии
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Расстройства ЖКТ
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Эндокринные расстройства
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Головные боли и слабость
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Нарушения работы органов дыхания
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Боли в спине, шее, суставах
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Головокружения
         </div>
         <div class="indication-item">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          <svg class="icon" width="20" height="20" aria-hidden="true"><use href="#i-check"/></svg>
           Нарушения работы внутренних органов
         </div>
       </div>
@@ -354,7 +369,7 @@
       <div class="contacts-card reveal">
         <div class="contact-row">
           <span class="contact-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-phone"/></svg>
           </span>
           <div>
             <p class="contact-label">Телефон</p>
@@ -363,7 +378,7 @@
         </div>
         <div class="contact-row">
           <span class="contact-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-telegram"/></svg>
           </span>
           <div>
             <p class="contact-label">Telegram</p>
@@ -372,7 +387,7 @@
         </div>
         <div class="contact-row">
           <span class="contact-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-pin"/></svg>
           </span>
           <div>
             <p class="contact-label">Город приёма</p>
@@ -382,7 +397,7 @@
         </div>
         <div class="contact-row">
           <span class="contact-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-clock"/></svg>
           </span>
           <div>
             <p class="contact-label">Время работы</p>
@@ -418,14 +433,14 @@
 </footer>
 
 <button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow-up"/></svg>
 </button>
 
 <!-- GALLERY MODAL -->
 <div class="modal-backdrop" id="modalBackdrop">
   <div class="modal-box">
     <button class="modal-close" id="modalClose">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <svg class="icon" width="16" height="16" aria-hidden="true"><use href="#i-close"/></svg>
     </button>
     <div class="modal-image">
       <img id="modalImage" src="" alt="" />
@@ -435,15 +450,15 @@
       <p id="modalDescription"></p>
       <div class="modal-meta">
         <div class="modal-meta-row">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-users"/></svg>
           <div><p class="modal-meta-label">Кому подходит</p><p id="modalSuitable"></p></div>
         </div>
         <div class="modal-meta-row">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-clock"/></svg>
           <div><p class="modal-meta-label">Длительность</p><p id="modalDuration"></p></div>
         </div>
         <div class="modal-meta-row">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4"/><path d="m6.34 6.34-2.83-2.83"/><path d="M2 12h4"/><path d="m6.34 17.66-2.83 2.83"/><path d="M12 18v4"/><path d="m17.66 17.66 2.83 2.83"/><path d="M18 12h4"/><path d="m17.66 6.34 2.83-2.83"/></svg>
+          <svg class="icon" width="18" height="18" aria-hidden="true"><use href="#i-sparkle"/></svg>
           <div><p class="modal-meta-label">Ожидаемый эффект</p><p id="modalEffect"></p></div>
         </div>
       </div>
@@ -453,6 +468,5 @@
 </div>
 
 <script src="script.js"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
